@@ -8,7 +8,7 @@ service = Service(executable_path=ChromeDriverManager().install())
 driver = webdriver.Chrome(service=service)
 
 # Open page login
-driver.get("http://preview.colorlib.com/theme/bootstrap/login-form-18/")
+driver.get("https://preview.colorlib.com/theme/bootstrap/login-form-18/")
 
 #in login
 username_field = driver.find_element("xpath", "//input[@placeholder='Username']")
